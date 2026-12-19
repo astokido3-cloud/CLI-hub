@@ -1,3 +1,10 @@
+## Screenshots
+
+### Menu screen
+![CLI Hub menu screen](screenshot/menu.png)
+
+### Prompt screen
+![CLI Hub prompt screen](screenshot/prompt.png)
 
 # CLI Hub
 

@@ -1,9 +1,10 @@
 ## Screenshots
 
-![CLI Hub main menu](file:///home/asto/Pictures/Screenshots/Screenshot_20261219_210146.png)
+### Menu screen
+![CLI Hub menu screen](screenshots/menu.png)
 
-
-
+### Prompt screen
+![CLI Hub prompt screen](screenshots/prompt.png)
 
 # CLI Hub
 

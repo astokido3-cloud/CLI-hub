@@ -1,7 +1,7 @@
 ## Screenshots
 
 ### Menu screen
-![CLI Hub menu screen](screenshots/menu.png)
+![CLI Hub menu screen](screenshots/Screenshot_20261219_210146.png)
 
 ### Prompt screen
 ![CLI Hub prompt screen](screenshots/prompt.png)

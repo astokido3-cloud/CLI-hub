@@ -1,3 +1,10 @@
+## Screenshots
+
+![CLI Hub main menu](file:///home/asto/Pictures/Screenshots/Screenshot_20261219_210146.png)
+
+
+
+
 # CLI Hub
 
 CLI Hub is a Linux command-line app for using AI models from one menu.

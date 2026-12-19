@@ -1,10 +1,4 @@
-## Screenshots
 
-### Menu screen
-![CLI Hub menu screen](screenshot/menu.png)
-
-### Prompt screen
-![CLI Hub prompt screen](screenshot/prompt.png)
 
 # CLI Hub
 
@@ -14,6 +8,13 @@ Available models:
 
 - Google Gemini Flash-Lite
 - NVIDIA Nemotron 3.5 Lightning 30B A3B
+## Screenshots
+
+
+![CLI Hub menu screen](screenshot/menu.png)
+
+
+![CLI Hub prompt screen](screenshot/prompt.png)
 
 ## Requirements
 
